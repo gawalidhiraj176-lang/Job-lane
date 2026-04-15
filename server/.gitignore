@@ -1,0 +1,118 @@
+node_modules
+config.env
+.env
+# ----------------------
+# OS generated files
+# ----------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# ----------------------
+# Logs
+# ----------------------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env
+.env.*
+*.local
+
+# ----------------------
+# Dependency directories
+# ----------------------
+node_modules/
+vendor/
+bower_components/
+
+# ----------------------
+# Build outputs
+# ----------------------
+dist/
+build/
+out/
+target/
+*.class
+*.jar
+*.war
+
+# ----------------------
+# IDE / Editor folders
+# ----------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ----------------------
+# Java / Kotlin
+# ----------------------
+.gradle/
+build/
+
+# ----------------------
+# C / C++
+# ----------------------
+*.o
+*.obj
+*.exe
+*.out
+
+# ----------------------
+# Mac / Linux temp files
+# ----------------------
+*.swp
+*.tmp
+*.temp
+
+# ----------------------
+# Coverage reports
+# ----------------------
+coverage/
+*.lcov
+
+# ----------------------
+# Misc
+# ----------------------
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+
+# ----------------------
+# Docker
+# ----------------------
+.dockerignore
+Dockerfile.local
+
+# ----------------------
+# Optional: Lock files (keep if needed)
+# ----------------------
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
